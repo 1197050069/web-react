@@ -1,0 +1,114 @@
+/* ===========================
+   GLOBAL STYLE
+=========================== */
+
+.tengah {
+  text-align: center;
+  width: 100%;
+}
+
+a.tbl-biru {
+  background: #3f72af;
+  border-radius: 20px;
+  margin-top: 20px;
+  padding: 15px 20px;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+a.tbl-biru:hover {
+  background: #fc5185;
+  text-decoration: none;
+}
+
+a.tbl-pink {
+  background: #fc5185;
+  border-radius: 20px;
+  margin-top: 20px;
+  padding: 15px 20px;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+a.tbl-pink:hover {
+  background: #3f72af;
+  text-decoration: none;
+}
+
+/* ===========================
+   LAYOUT DESKTOP
+=========================== */
+
+section {
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px; /* Jarak gambar & teks */
+  margin-bottom: 50px;
+}
+
+/* FOTO RESPONSIF */
+section img {
+  width: 100%;
+  max-width: 500px; /* Maksimal 500px di layar besar */
+  height: auto;
+  border-radius: 10px;
+  object-fit: contain;
+  display: block;
+}
+
+/* TEXT */
+p {
+  margin: 10px 0;
+  padding: 10px 0;
+}
+
+.kolom {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.kolom .deskripsi {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: "comic sans ms";
+  color: #364f6b;
+}
+
+h2 {
+  font-family: "comic sans ms";
+  font-weight: 800;
+  font-size: 45px;
+  margin-bottom: 20px;
+  color: #364f6b;
+  width: 100%;
+  line-height: 50px;
+}
+
+/* ===========================
+   RESPONSIVE (TABLET & HP)
+=========================== */
+
+@media screen and (max-width: 991.98px) {
+  section {
+    display: block;
+    text-align: center;
+  }
+
+  section img {
+    width: 100%;       /* isi 90% layar, tidak terlalu mepet */
+    max-width: 350px; /* batas maksimal gambar di HP */
+    margin: 0 auto;
+  }
+
+  .kolom {
+    margin-top: 20px;
+  }
+
+  h2 {
+    font-size: 32px;
+    line-height: 36px;
+  }
+}
